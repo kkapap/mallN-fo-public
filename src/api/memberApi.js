@@ -11,7 +11,7 @@ export const loginPost = async (loginParam) => {
     form.append('username', loginParam.email)
     form.append('password', loginParam.pw)
 
-    const res = await axios.post(`${host}/login`, form, header)
+     const res = await axios.post(`${host}/login`, form, header)
 
     return res.data
 
